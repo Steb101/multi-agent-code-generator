@@ -10,7 +10,7 @@ A multi-agent system that turns a plain-language request into a working, tested 
 
 The agents never touch the file system directly. Every file write, test run and usage report goes through a custom MCP (Model Context Protocol) server, so the tool surface is small, logged and easy to swap. A usage tracker records API calls and tokens per agent, and a Flask GUI lets a user type a request and watch the build.
 
-The repository includes the last application the system generated: a "Culture Facts" terminal app with its JSON data and test suite.
+The repository includes the last application the system generated: a "Culture Facts" terminal app with its JSON data and test suite. That run shipped a mismatch the generated tests expose: the service code reads the data as a list while the data file the coder wrote is keyed by name.
 
 ## Highlights
 
